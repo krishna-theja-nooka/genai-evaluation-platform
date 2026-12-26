@@ -6,6 +6,27 @@ A Python-first evaluation harness for testing grounded GenAI applications before
 
 > The goal is not to trust one opaque "LLM-as-a-judge" score. This project combines transparent deterministic checks with explicit thresholds, repeatable datasets, and CI regression gates.
 
+## Demo
+
+![GenAI Evaluation Platform demo](assets/demo/demo.gif)
+
+It compares a deliberately weak baseline with a new version, then shows the result for each case.
+
+[Watch the full-quality video](assets/demo/demo.mp4)
+
+<details>
+<summary>Output screenshots</summary>
+
+![Baseline pass rate 0.0. The new version passes.](assets/demo/output-1.png)
+
+*Baseline pass rate 0.0. The new version passes.*
+
+![Results for each case, including the prompt injection test.](assets/demo/output-2.png)
+
+*Results for each case, including the prompt injection test.*
+
+</details>
+
 ## What this demonstrates
 
 - Evaluation-driven development for RAG and agent applications
